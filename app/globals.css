@@ -1,16 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
-
-
-@media (prefers-reduced-motion: reduce) {
-  .mouse-trail-dot {
-    display: none;
-  }
-}
 @plugin "tailwindcss-animate";
 
 @custom-variant dark (&:is(.dark *));
 
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
 
 @theme inline {
   --color-background: var(--background);
@@ -124,15 +121,6 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
-}
-
 /* Static fallback that matches the canvas sky, so no white flash while JS loads */
 html {
   background: #0a0624 linear-gradient(180deg, #03030f 0%, #120a3a 55%, #2d1b69 100%) fixed;
@@ -147,4 +135,23 @@ html {
     @apply text-foreground;
     background: transparent;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mouse-trail-dot {
+    display: none;
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
 }
