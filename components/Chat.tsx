@@ -236,7 +236,7 @@ function Welcome({ onPick }: { onPick: (text: string) => void }) {
       <div className="mb-5 text-center">
         <div className="mx-auto mb-3 size-16 overflow-hidden rounded-full ring-4 ring-orange-400/70">
           <Image
-            src="/images/murtazaafzali.png"
+            src="/images/robot.png"
             width={64}
             height={64}
             alt="Murtaza AI Agent"
@@ -534,7 +534,7 @@ export default function ChatPage({ onClose }: ChatPageProps) {
           <div className="relative size-11">
             <div className="size-full overflow-hidden rounded-full ring-2 ring-orange-500/80">
               <Image
-                src="/images/murtazaafzali.png"
+                src="/images/robot.png"
                 width={44}
                 height={44}
                 alt="Murtaza AI Agent"

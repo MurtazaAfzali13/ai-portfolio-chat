@@ -3,7 +3,6 @@
 
 import { useState } from "react";
 import dynamic from "next/dynamic";
-import Image from "next/image";
 import Link from "next/link";
 import Technologies from "@/components/Technologies";
 import DownloadCV from "@/components/DownloadCV";
@@ -81,19 +80,6 @@ export default function HomePage() {
         {/* HERO */}
         <section className="fade-in mb-16 px-4">
           <div className="mb-8 flex flex-col items-center">
-            <div className="w-60 h-60 mb-6 rounded-full overflow-hidden border-4 border-yellow-300 shadow-2xl backdrop-blur-lg bg-white/20 avatar-glow">
-              <Link href="/image">
-                <Image
-                  src="/images/murtazaafzali.png"
-                  alt="Murtaza Afzali - AI & Full-Stack Engineer"
-                  className="w-full h-full object-cover"
-                  width={200}
-                  height={200}
-                  priority
-                />
-              </Link>
-            </div>
-
             <h1 className="text-6xl md:text-7xl font-bold mb-6 text-white text-center drop-shadow-2xl">
               Hi, I am{" "}
               <span className="text-yellow-300 glow-text">Murtaza Afzali</span>
@@ -307,9 +293,6 @@ export default function HomePage() {
         .glow-text {
           text-shadow: 0 0 10px rgba(255, 255, 0, 0.5),
             0 0 20px rgba(255, 255, 0, 0.3), 0 0 30px rgba(255, 255, 0, 0.2);
-        }
-        .avatar-glow {
-          box-shadow: 0 0 40px rgba(253, 224, 71, 0.35);
         }
         .hover-lift:hover {
           transform: translateY(-5px);
